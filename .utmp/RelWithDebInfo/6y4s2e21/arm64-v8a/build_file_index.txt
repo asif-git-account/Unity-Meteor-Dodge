@@ -1,0 +1,2 @@
+D:\Unity-Projects\3D Dodge METEOR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+D:\Unity-Projects\3D Dodge METEOR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

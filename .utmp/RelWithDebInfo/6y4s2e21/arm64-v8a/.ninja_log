@@ -1,0 +1,10 @@
+# ninja log v5
+36	3619	8061916900856884	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	286d7421d71fc3db
+28	3724	8061916901325638	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	dd14ccb1e081e106
+20	3761	8061916902208840	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	64fd7d949d0bf0a4
+11	3949	8061916904056793	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	383adf8a15aea08e
+44	4365	8061916908547212	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	1adf4514e1aaa96c
+1	4650	8061916911566329	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	adba1fc27cf03ac8
+3633	5595	8061916921061328	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	9d283a0fe8dc8eb8
+3740	5948	8061916924635779	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	db50f68fa0abdb36
+5949	6252	8061916927641720	D:/Unity-Projects/3D Dodge METEOR/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/6y4s2e21/obj/arm64-v8a/libgame.so	9becabe2dc986ec8
